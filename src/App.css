@@ -1,0 +1,224 @@
+.navbar-nav a{
+  font-size: 18px;
+}
+
+/* About Component Styles */
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px;
+  font-family: 'Roboto', sans-serif;  /* Modern font for better readability */
+  color: #333;
+  background-color: #f9f9f9;  /* Light background for a clean look */
+  border-radius: 10px;  /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Soft shadow for depth */
+}
+
+.about-container h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #f57c00;  /* Orange color for 'About our Shop' */
+  margin-bottom: 30px;
+  font-weight: 600;  /* Bold title for emphasis */
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  color: #555;  /* Slightly lighter color for body text */
+}
+
+.about-container h2 {
+  font-size: 1.8rem;
+  color: #f57c00;  /* Orange color for 'Our Features' */
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-weight: 500;  /* Slightly lighter heading for sub-sections */
+}
+
+.about-container ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 30px;  /* Added margin for better spacing */
+}
+
+.about-container li {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  padding-left: 30px;
+  position: relative;
+  color: #444;
+}
+
+.about-container li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #f57c00;  /* Orange color for checkmarks */
+  font-size: 1.2rem;  /* Slightly larger checkmark for better visibility */
+}
+
+.about-container .about-footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.1rem;
+  color: #777;  /* Lighter color for footer */
+  padding-top: 20px;
+  border-top: 2px solid #eee;  /* Subtle line to separate footer */
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 20px;
+    margin: 10px;
+  }
+
+  .about-container h1 {
+    font-size: 2rem;
+  }
+
+  .about-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-container li {
+    font-size: 1rem;
+  }
+
+  .about-container .about-footer {
+    font-size: 1rem;
+  }
+}
+
+/* Footer Component Styles */
+.footer-container {
+  background-color: #333;
+  color: white;
+  padding: 5px 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.footer-left, .footer-middle, .footer-right {
+  flex: 1;
+}
+
+.footer-left h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  font-size: 1rem;
+}
+
+.footer-middle h4, .footer-right h4 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.footer-middle ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.footer-middle ul li {
+  margin: 10px 0;
+}
+
+.footer-middle ul li a {
+  color: #f57c00;
+  text-decoration: none;
+}
+
+.footer-middle ul li a:hover {
+  text-decoration: underline;
+}
+
+.social-links a {
+  display: block;
+  color: #f57c00;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.footer-bottom p {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-left, .footer-middle, .footer-right {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}
+
+
+/* Login Component Styles */
+
+.login-container {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-weight: bold;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
